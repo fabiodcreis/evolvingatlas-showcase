@@ -25,6 +25,7 @@ AI coding tools support selected development activities. Product decisions, revi
 - Frontend: React and TypeScript
 - Data: PostgreSQL and Supabase
 - Hosting and delivery: Cloudflare
+- Base map data: Natural Earth and NASA Visible Earth
 - Version control and collaboration: GitHub
 
 This is intentionally a summary, not an exhaustive list of services or implementation details.
@@ -39,5 +40,5 @@ This is intentionally a summary, not an exhaustive list of services or implement
 ## Learn more
 
 - [Product](https://evolvingatlas.com/)
-- [Editor](https://evolvingatlas.com/editor?base=blank)
+- [Editor](https://evolvingatlas.com/editor)
 - [Public release notes](https://evolvingatlas.com/versions)
