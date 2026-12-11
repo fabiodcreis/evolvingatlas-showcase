@@ -67,7 +67,7 @@ Every map is **authored by its user**. Evolving Atlas does not generate maps wit
 <table>
   <tr>
     <td width="33%" align="center">
-      <img src="https://evolvingatlas.com/home/step-maps.webp" alt="Choosing a starting map"><br>
+      <br><h1>🗺️</h1>
       <b>1. Pick a starting map</b><br>
       <sub>A blank world, a satellite-style natural world, or a World 2026 template.</sub>
     </td>
@@ -164,7 +164,7 @@ This is a **public showcase**, not the application's source repository. The Evol
 [![Portfolio](https://img.shields.io/badge/Portfolio-freis.evolvingatlas.com-8B5E34?style=flat-square)](https://freis.evolvingatlas.com/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-fabiodcreis-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/fabiodcreis/)
 [![GitHub](https://img.shields.io/badge/GitHub-fabiodcreis-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/fabiodcreis)
-[![Contact](https://img.shields.io/badge/Contact-evolvingatlas.com-2F6B4F?style=flat-square)](https://evolvingatlas.com/contact)
+[![Email](https://img.shields.io/badge/Email-info%40evolvingatlas.com-2F6B4F?style=flat-square&logo=maildotru&logoColor=white)](mailto:info@evolvingatlas.com)
 
 ---
 
