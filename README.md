@@ -153,51 +153,9 @@ Evolving Atlas is built by **one person and a team of AI agents**. I set the dir
 
 ### The team
 
-```mermaid
-flowchart TD
-    F["Fábio Reis<br/>Founder · product, decisions, release approval"]
-    C["Coordinator & Architect<br/>Claude Opus · plans, delegates, diagnoses"]
-    F <--> C
-
-    C --> B
-    C --> Q
-    C --> P
-
-    subgraph B["Build"]
-        direction TB
-        UX["UX/UI Designer"]
-        FE["Frontend Developer"]
-        BE["Backend & Integrations"]
-        DB["Cartography & Database"]
-    end
-
-    subgraph Q["Verify"]
-        direction TB
-        QA["QA & Test Engineer"]
-        SEC["Security Engineer"]
-        REV["Code Reviewer & Release Manager"]
-    end
-
-    subgraph P["Content"]
-        direction TB
-        HIS["Historical & Demo"]
-        MKT["Product Marketing & SEO"]
-    end
-```
-
-| Who | Role | Default model |
-| --- | --- | --- |
-| 👤 **Fábio Reis** | Product, priorities, design and technical decisions, approval of every production release | Human |
-| 🧭 **Coordinator & Architect** | Sizes each task, writes the plan, hands out the work and handles failures | Claude Opus |
-| 🎨 **UX/UI Designer** | Interface, interaction and accessibility | Claude Sonnet |
-| 🖥️ **Frontend Developer** | Pages, components and editor features | Claude Sonnet |
-| 🔌 **Backend & Integrations** | Server logic, accounts and external services | Claude Sonnet |
-| 🗺️ **Cartography & Database** | Geometry, base maps and data storage | Claude Sonnet |
-| 🛡️ **Security Engineer** | Reviews sensitive changes; reports problems, never edits code | Claude Sonnet |
-| 🔍 **Code Reviewer & Release Manager** | Code review, pull requests and release preparation | Claude Sonnet |
-| 🧪 **QA & Test Engineer** | Tests, and exploratory checks on the test site | Claude Haiku |
-| 📜 **Historical & Demo** | Example maps and historical content | Claude Haiku |
-| 📣 **Product Marketing & SEO** | Positioning, site copy and search | Claude Haiku |
+<div align="center">
+  <img src="docs/images/ai-team.png" alt="Team diagram. Fábio Reis works with the Coordinator and Architect (Claude Opus), who delegates to three groups. Build: UX/UI Designer, Frontend Developer, Backend and Integrations, Cartography and Database, all on Sonnet. Verify: Security Engineer and Reviewer and Release Manager on Sonnet, QA and Test Engineer on Haiku. Content: Historical and Demo, Marketing and SEO, both on Haiku." width="720">
+</div>
 
 ### How the team works
 
@@ -209,24 +167,9 @@ flowchart TD
 
 ### Development cycle
 
-```mermaid
-flowchart TD
-    I["Idea or issue"] --> PL["Size and plan<br/>Coordinator"]
-    PL --> RK{"High risk?"}
-    RK -- yes --> PR["Plan review"]
-    PR --> BU
-    RK -- no --> BU["Build<br/>specialist agents"]
-    BU --> CR["Automated checks<br/>and code review"]
-    CR -- fixes --> BU
-    CR --> FS["Full test suite<br/>on the release candidate"]
-    FS -- fixes --> BU
-    FS --> TS["Test site<br/>end-to-end, accessibility, performance, QA agent"]
-    TS -- fixes --> BU
-    TS --> OK{"Fábio approves?"}
-    OK -- not yet --> PL
-    OK -- yes --> PD["Production<br/>and smoke tests"]
-    PD -- feedback --> I
-```
+<div align="center">
+  <img src="docs/images/development-cycle.png" alt="Development cycle in nine steps: idea or issue, size and plan, plan review when the risk is high, build, checks and code review, full test suite, test site, Fábio approves, production. Failed checks return to build, a release that is not approved returns to planning, and production feedback starts a new cycle." width="640">
+</div>
 
 Work moves in small changes. Only a version that has passed on the test site can be released.
 
